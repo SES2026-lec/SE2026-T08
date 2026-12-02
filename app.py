@@ -11,4 +11,7 @@ def home():
     print("ほうじ茶")
     return "Hello World! I'm using Flask."
 
+if __name__ == "__main__":
+    app.run(debug=True)
+    
 # 課題5追記
